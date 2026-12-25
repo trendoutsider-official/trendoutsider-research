@@ -1,0 +1,37 @@
+provider,model,status,price_type,input_usd_per_1m,cached_input_usd_per_1m,cache_write_usd_per_1m,output_usd_per_1m,effective_from,effective_to,source_url,source_type,notes
+Anthropic,Claude Fable 5.2,Current,Standard,8,0.2,10,40,2026-11-09,,https://claude.com/pricing,Official,Fast mode 2x
+Anthropic,Claude Opus 5.6,Current,Standard,4,0.2,5,20,2026-12-21,,https://claude.com/pricing,Official,
+Anthropic,Claude Sonnet 5.6,Current,Standard,2,0.1,2.5,10,2026-12-21,,https://claude.com/pricing,Official,
+Anthropic,Claude Haiku 5.5,Current,"Standard, prompts up to 100K tokens",0.1,0.01,0.125,0.5,2026-10-07,,https://claude.com/pricing,Official,Tiered by prompt length
+Anthropic,Claude Haiku 5.5,Current,"Standard, prompts over 100K tokens",0.5,0.05,0.625,2.5,2026-10-07,,https://claude.com/pricing,Official,Tiered by prompt length
+Anthropic,Claude Opus 5.5,Legacy,Standard,4,0.2,5,20,2026-09-22,,https://claude.com/pricing,Official,Fast mode 2x
+Anthropic,Claude Sonnet 5.5,Legacy,Standard,2,0.1,2.5,10,2026-10-07,,https://claude.com/pricing,Official,Cache read cut from 0.20 to 0.10 on 7 Oct 2026
+Anthropic,Claude Sonnet 5.5,History,Standard (before cache cut),2,0.2,,10,2026-09-28,2026-10-06,https://ppc.land/anthropic-haiku-5-5-costs-90-less-than-4-5-for-prompts-to-100-000-tokens/,Secondary,Cache read price before 7 Oct 2026
+Anthropic,Claude Fable 5.1,Legacy,Standard,10,0.25,12.5,50,,,https://claude.com/pricing,Official,Release date not covered by this index
+Anthropic,Claude Sonnet 5,Legacy,Standard,2,0.2,2.5,10,2026-06-30,,https://claude.com/pricing,Official,"Launched as an introductory price; Anthropic said it would rise to 3/15 after 31 Aug 2026, but its pricing page lists 2/10 as of 25 Dec 2026"
+Anthropic,Claude Opus 5,Legacy,Standard,5,0.5,6.25,25,2026-07-24,,https://claude.com/pricing,Official,
+Anthropic,Claude Fable 5,Legacy,Standard,10,1,12.5,50,2026-06-09,,https://claude.com/pricing,Official,
+Anthropic,Claude Opus 4.8,Legacy,Standard,5,0.5,6.25,25,,,https://claude.com/pricing,Official,
+Anthropic,Claude Sonnet 4.6,Legacy,Standard,3,0.3,3.75,15,,,https://claude.com/pricing,Official,
+Anthropic,Claude Haiku 4.5,Legacy,Standard,1,0.1,1.25,5,,,https://claude.com/pricing,Official,
+OpenAI,GPT-6.3 Astra,Current,"Standard, up to 272K input tokens",8,0.4,,40,2026-12-11,,https://developers.openai.com/api/docs/pricing,Official,Fast mode about 2x
+OpenAI,GPT-6.3 Astra,Current,"Standard, over 272K input tokens",16,0.8,,60,2026-12-11,,https://developers.openai.com/api/docs/pricing,Official,Long rates apply to the whole request
+OpenAI,GPT-6.2 Sol,Current,"Standard, up to 272K input tokens",2,0.1,,10,2026-11-17,,https://developers.openai.com/api/docs/pricing,Official,
+OpenAI,GPT-6.2 Sol,Current,"Standard, over 272K input tokens",4,0.2,,15,2026-11-17,,https://developers.openai.com/api/docs/pricing,Official,Long rates apply to the whole request
+OpenAI,GPT-6.1 Terra,Current,"Standard, up to 272K input tokens",1,0.05,,5,,,https://developers.openai.com/api/docs/pricing,Official,Release date not covered by this index
+OpenAI,GPT-6.1 Terra,Current,"Standard, over 272K input tokens",2,0.1,,7.5,,,https://developers.openai.com/api/docs/pricing,Official,Long rates apply to the whole request
+OpenAI,GPT-6 Luna,Current,"Standard, up to 272K input tokens",0.1,0.01,,0.5,,,https://developers.openai.com/api/docs/pricing,Official,Release date not covered by this index
+OpenAI,GPT-6 Luna,Current,"Standard, over 272K input tokens",0.2,0.02,,0.75,,,https://developers.openai.com/api/docs/pricing,Official,Long rates apply to the whole request
+OpenAI,GPT-6.2 Astra,History,Standard,8,0.4,,40,2026-11-17,2026-12-10,https://www.testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis/,Secondary,20% below GPT-6 Astra; superseded by GPT-6.3 Astra at the same price
+OpenAI,GPT-6 Astra,Legacy,"Standard, up to 272K input tokens",10,1,12.5,50,2026-09-03,,https://developers.openai.com/docs/models/gpt-6-astra,Official,
+OpenAI,GPT-6 Astra,Legacy,"Standard, over 272K input tokens",20,2,,75,2026-09-03,,https://developers.openai.com/docs/models/gpt-6-astra,Official (calculated),OpenAI states 2x input and cache rates and 1.5x output above 272K input tokens
+OpenAI,GPT-5.6 Sol,History,Standard,5,,,30,2026-07-09,,https://rits.shanghai.nyu.edu/ai/openai-launches-gpt-5-6-family-sol-terra-and-luna-reach-general-availability/,Secondary,Cached price not covered
+OpenAI,GPT-5.6 Terra,History,Standard,2.5,,,15,2026-07-09,,https://rits.shanghai.nyu.edu/ai/openai-launches-gpt-5-6-family-sol-terra-and-luna-reach-general-availability/,Secondary,Cached price not covered
+OpenAI,GPT-5.6 Luna,History,Standard,1,,,6,2026-07-09,,https://rits.shanghai.nyu.edu/ai/openai-launches-gpt-5-6-family-sol-terra-and-luna-reach-general-availability/,Secondary,Cached price not covered
+Google,Gemini Helium,Current,Standard,1.5,0.075,,7.5,2026-12-18,,https://aistudio.google.com/docs/pricing,Official,Free tier available
+Google,Gemini 4 Neon,Current,Standard,3,0.15,,15,2026-11-18,,https://aistudio.google.com/docs/pricing,Official,No free tier
+Google,Gemini 4 Hydrogen,Current,Standard,1.5,0.075,,7.5,2026-11-12,,https://aistudio.google.com/docs/pricing,Official,Free tier available
+Google,Gemini 4 Carbon,History,Introductory,2,0.1,,10,2026-11-10,2026-11-30,https://9to5google.com/2026/11/10/gemini-app-4-carbon/,Secondary,Introductory price
+Google,Gemini 4 Carbon,Current,Standard (reported),4,0.2,,20,2026-12-01,,https://techjacksolutions.com/?p=109566,Secondary,Not confirmed on the official pricing page in our 25 Dec check
+Google,Gemini 4 Argon,History,Introductory,2,0.1,,10,2026-10-13,2026-11-30,https://fourweekmba.com/ai-gemini-4-argon-goes-global-price-doubles-after-nov-30/,Secondary,Introductory price
+Google,Gemini 4 Argon,Current,Standard (reported),4,,,20,2026-12-01,,https://letsdatascience.com/news/gemini-4-argon-undercuts-claude-on-price-73027210,Secondary,Not confirmed on the official pricing page in our 25 Dec check
