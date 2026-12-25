@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "TrendOutsider AI Model Price Index"
+version: "2026.12.25"
+date-released: 2026-12-25
+authors:
+  - name: "TrendOutsider Editorial Team"
+    website: "https://trendoutsider.com/"
+license: CC-BY-4.0
+url: "https://trendoutsider.com/ai-model-price-index/"
+repository: "https://github.com/trendoutsider-official/trendoutsider-research"
+abstract: "Published API prices for Anthropic, OpenAI and Google models in USD per 1 million tokens, with cached-input and cache-write prices, long-context and prompt-size tiers, introductory prices and dated price changes. Each row records its source and verification type."
+keywords:
+  - llm
+  - api pricing
+  - anthropic
+  - openai
+  - google gemini
+  - tokens
