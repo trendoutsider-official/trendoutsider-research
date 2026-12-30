@@ -30,8 +30,8 @@ OpenAI,GPT-5.6 Terra,History,Standard,2.5,,,15,2026-07-09,,https://rits.shanghai
 OpenAI,GPT-5.6 Luna,History,Standard,1,,,6,2026-07-09,,https://rits.shanghai.nyu.edu/ai/openai-launches-gpt-5-6-family-sol-terra-and-luna-reach-general-availability/,Secondary,Cached price not covered
 Google,Gemini Helium,Current,Standard,1.5,0.075,,7.5,2026-12-18,,https://aistudio.google.com/docs/pricing,Official,Free tier available
 Google,Gemini 4 Neon,Current,Standard,3,0.15,,15,2026-11-18,,https://aistudio.google.com/docs/pricing,Official,No free tier
-Google,Gemini 4 Hydrogen,Current,Standard,1.5,0.075,,7.5,2026-11-12,,https://aistudio.google.com/docs/pricing,Official,Free tier available
+Google,Gemini 4 Hydrogen,Available (price unverified),Standard,1.5,0.075,,7.5,2026-11-12,,https://ai.google.dev/gemini-api/docs/models,Official,"Listed in Google's model documentation on 2026-12-31 but no longer on the pricing page; 1.50/7.50 is the launch price, not a confirmed current price"
 Google,Gemini 4 Carbon,History,Introductory,2,0.1,,10,2026-11-10,2026-11-30,https://9to5google.com/2026/11/10/gemini-app-4-carbon/,Secondary,Introductory price
 Google,Gemini 4 Carbon,Current,Standard (reported),4,0.2,,20,2026-12-01,,https://techjacksolutions.com/?p=109566,Secondary,Not confirmed on the official pricing page in our 25 Dec check
 Google,Gemini 4 Argon,History,Introductory,2,0.1,,10,2026-10-13,2026-11-30,https://fourweekmba.com/ai-gemini-4-argon-goes-global-price-doubles-after-nov-30/,Secondary,Introductory price
-Google,Gemini 4 Argon,Current,Standard (reported),4,,,20,2026-12-01,,https://letsdatascience.com/news/gemini-4-argon-undercuts-claude-on-price-73027210,Secondary,Not confirmed on the official pricing page in our 25 Dec check
+Google,Gemini 4 Argon,Deprecated,Standard (reported),4,,,20,2026-12-01,2026-12-14,https://ai.google.dev/gemini-api/docs/changelog,Official,"Deprecated 2026-12-15: API requests from existing projects route to gemini-4-carbon at Carbon rates; new projects cannot call it"
