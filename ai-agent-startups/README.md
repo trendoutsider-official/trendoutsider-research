@@ -1,10 +1,10 @@
-# AI agent startups: 14-company comparison (v1.1)
+# AI agent startups: 14-company comparison (v1.2)
 
 Dataset behind TrendOutsider's guide: https://trendoutsider.com/ai-agent-startups-guide/
 
 ## Files
-- `trendoutsider-ai-agent-startups-v1-1-2027-01-01.csv`: 14 companies, 16 columns. The `sources` column lists the URLs that support each row.
-- `trendoutsider-ai-agent-startups-source-ledger-v1-1-2027-01-01.csv`: one row per claim (company, claim, source URL, source type, access date). 45 rows.
+- `trendoutsider-ai-agent-startups-v1-2-2027-01-01.csv`: 14 companies, 16 columns. The `sources` column lists the URLs that support each row.
+- `trendoutsider-ai-agent-startups-source-ledger-v1-2-2027-01-01.csv`: one row per claim (company, claim, source URL, source type, access date). 46 rows.
 
 ## Columns (dataset)
 company, founded, headquarters, status_1_jan_2027, what_it_sells, trendoutsider_category, product_type, primary_customers, latest_confirmed_financing, financing_date, lead_investors, reported_valuation_at_that_financing, cumulative_funding_reported, public_pricing_found, sources, verified_on
@@ -24,6 +24,7 @@ company, founded, headquarters, status_1_jan_2027, what_it_sells, trendoutsider_
 - This is not a ranking. Funding is not a measure of product quality.
 
 ## Versions
+- v1.2 (1 Jan 2027): Cursor row notes the 30 Nov 2026 rename of the Cursor desktop app to Grok Build (source: grok.com announcement).
 - v1.1 (1 Jan 2027): added source URLs and the ledger. Corrected Yuma AI's valuation (company-stated over $30M), the nature of SAP's n8n stake (secondary share sale; no new primary capital reported), Harvey's reported total (more than $1.5B) and Make's pricing note (official page showed no prices; a third-party listing is labelled).
 - v1.0 (1 Jan 2027): https://trendoutsider.com/wp-content/uploads/2027/01/trendoutsider-ai-agent-startups-2027-01-01.csv
 
