@@ -36,4 +36,4 @@ All figures are reproduced by `python findings.py` from `ai-model-price-index.cs
 
 ## Google (caveat)
 
-Gemini 4 Argon and Gemini 4 Carbon were listed at an introductory $2 / $10 until 30 November 2026. A list price of $4 / $20 from 1 December 2026 is reported by secondary sources but was not confirmed on Google's official pricing page on 25 December 2026. These rows are labelled accordingly.
+Gemini 4 Argon and Gemini 4 Carbon were listed at an introductory $2 / $10 until 30 November 2026. Gemini 4 Carbon's $4 / $20 list price from 1 December 2026 was reported by secondary sources on 25 December 2026 and was confirmed on Google's official pricing page on 1 January 2027. Gemini 4 Argon was deprecated on 15 December 2026.

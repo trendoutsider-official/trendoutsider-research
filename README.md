@@ -6,13 +6,13 @@ Open datasets maintained by the editorial team at [TrendOutsider](https://trendo
 
 | Dataset | File | Last checked | Live page |
 |---|---|---|---|
-| AI Model Price Index: API prices per 1M tokens for Anthropic, OpenAI and Google models, current and historical | [`ai-model-price-index.csv`](ai-model-price-index.csv) | 25 Dec 2026 | [AI Model Price Index](https://trendoutsider.com/ai-model-price-index/) |
+| AI Model Price Index: API prices per 1M tokens for Anthropic, OpenAI and Google models, current and historical | [`ai-model-price-index.csv`](ai-model-price-index.csv) | 1 Jan 2027 | [AI Model Price Index](https://trendoutsider.com/ai-model-price-index/) |
 
 The [AI Model Release Tracker](https://trendoutsider.com/ai-model-release-tracker/) will be added as a dataset in a later update.
 
 ## AI Model Price Index at a glance
 
-- 36 rows: 18 current, 11 legacy and 7 historical price points.
+- 36 rows: 17 current, 11 legacy, 7 historical and 1 deprecated price point.
 - Prices are in USD per 1 million tokens. Columns cover uncached input, cached input (cache reads), cache writes and output.
 - **Tiers are kept apart.** Long-context rates (OpenAI above 272K input tokens), Anthropic Haiku 5.5's large-prompt rate (above 100K tokens) and introductory prices are separate rows. Do not average or compare them as if they were one price.
 - **Every row names its source.** `source_type` is `Official` (provider pricing or model page), `Official (calculated)` (worked out from a rule the provider publishes) or `Secondary` (reported by a third party, because the provider page did not show it when we checked).
