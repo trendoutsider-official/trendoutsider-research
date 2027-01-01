@@ -1,0 +1,30 @@
+# AI agent startups: 14-company comparison (v1.1)
+
+Dataset behind TrendOutsider's guide: https://trendoutsider.com/ai-agent-startups-guide/
+
+## Files
+- `trendoutsider-ai-agent-startups-v1-1-2027-01-01.csv`: 14 companies, 16 columns. The `sources` column lists the URLs that support each row.
+- `trendoutsider-ai-agent-startups-source-ledger-v1-1-2027-01-01.csv`: one row per claim (company, claim, source URL, source type, access date). 45 rows.
+
+## Columns (dataset)
+company, founded, headquarters, status_1_jan_2027, what_it_sells, trendoutsider_category, product_type, primary_customers, latest_confirmed_financing, financing_date, lead_investors, reported_valuation_at_that_financing, cumulative_funding_reported, public_pricing_found, sources, verified_on
+
+## Methodology
+- Verified on 1 January 2027 against company announcements, regulatory filings (ServiceNow 10-K) and news reports. Each source is linked in the ledger.
+- We record the latest confirmed financing, not every round.
+- A round amount is not total funding, and a valuation is not an investment amount. Valuations are those reported for the named round, and most are self-reported.
+- Acquisitions are recorded as completed only when a completion announcement or filing exists (Cursor/SpaceX, 14 Aug 2026; Moveworks/ServiceNow, 15 Dec 2025).
+- Missing data is written as "Not disclosed", "Not verified", "Not independently confirmed", "Not applicable" or "Not source-linked in v1.1". It is never written as zero.
+- Public pricing was checked only for Yuma AI, Devin (Cognition) and Make.
+
+## Limitations
+- Some figures come from a single report or from third-party trackers. The ledger's `source_type` column says which.
+- A few founding years and headquarters (Cursor, Replit, Glean) are carried from earlier research without a linked source. They are labelled in the file.
+- Company-stated figures (for example Yuma AI's valuation of over $30M) are not independently audited.
+- This is not a ranking. Funding is not a measure of product quality.
+
+## Versions
+- v1.1 (1 Jan 2027): added source URLs and the ledger. Corrected Yuma AI's valuation (company-stated over $30M), the nature of SAP's n8n stake (secondary share sale; no new primary capital reported), Harvey's reported total (more than $1.5B) and Make's pricing note (official page showed no prices; a third-party listing is labelled).
+- v1.0 (1 Jan 2027): https://trendoutsider.com/wp-content/uploads/2027/01/trendoutsider-ai-agent-startups-2027-01-01.csv
+
+License: CC BY 4.0 (see repository LICENSE). Please credit "TrendOutsider".
